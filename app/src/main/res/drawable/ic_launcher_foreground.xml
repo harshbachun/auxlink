@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- jog wheel -->
+    <path android:fillColor="#FF0B0B0C" android:pathData="M54,24a30,30 0,1 0,0.001 0z"/>
+    <path android:fillColor="#FF2A2A2C" android:pathData="M54,40a14,14 0,1 0,0.001 0z"/>
+    <path android:fillColor="#FFF2F2F2" android:pathData="M50,47v14l11,-7z"/>
+    <!-- record dot -->
+    <path android:fillColor="#FFE3262E" android:pathData="M78,26a5,5 0,1 0,0.001 0z"/>
+</vector>
